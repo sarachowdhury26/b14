@@ -97,7 +97,10 @@ nav a:hover{
    Hero Section */
 
 .hero{
-    background: url("./assets/00.jpeg") center/cover no-repeat;
+    background-image: url("./assets/banner.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
     height: 620px;
 }
 .overlay{
